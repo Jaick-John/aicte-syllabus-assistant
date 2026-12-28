@@ -24,6 +24,20 @@ The project is complete and works as it stands. No work is in progress.
 
 Pitch material was removed from this repo on 28 December 2026.
 
+## Where things are
+
+| To do this | Use |
+|---|---|
+| Start the assistant | `run.bat` on Windows, or `python run.py`. Opens http://127.0.0.1:8000 |
+| Change how the PDF is split | `ingest.py` |
+| Change search, the prompt or citations | `assistant.py` |
+| Change the page people see | `index.html` |
+| Run the quick checks (no model needed) | `python test_assistant.py` |
+| Run the 25-question test | Move `eval/evaluation.xlsx` first, then `python eval/evaluate.py` |
+| Rebuild the university ranking | Needs the NIRF PDFs in `data/`. `python universities/read_nirf.py`, then `python universities/build.py` |
+
+After any change to search, the prompt or the model, write new questions to test it. All the existing question files have been seen, so a better score on them proves little.
+
 ## If you pick it up again
 
 1. Work out credit totals in code. Adding up semesters is the main weakness.
