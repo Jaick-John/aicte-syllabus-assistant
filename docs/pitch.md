@@ -24,7 +24,7 @@ What a Vice Chancellor is likely to weigh: will this embarrass the university, i
 
 ## The full pitch
 
-The ten-slide deck has a word-for-word script in its speaker notes. It takes about eight minutes, plus the demo.
+The deck shows five slides and takes three minutes, with the live demo in the middle: cover, demo, privacy, results, ask. The script is in the speaker notes. Five more slides (the problem, how it works, limits, other universities, the pilot plan) are hidden, ready for questions.
 
 ## Live demo (two minutes)
 
@@ -55,7 +55,7 @@ In the pilot, staff check answers before they are used. The official document de
 It keeps questions on your machine, which reduces the risk. Your legal office should confirm what applies. The main duties are reported to start on 13 May 2027.
 
 **"What does it cost?"**
-There is no subscription and no charge per question. You need a laptop with 16 GB of memory, ideally with a graphics card. The pilot fee is ₹[__].
+There is no subscription and no charge per question. You need a laptop with 16 GB of memory, ideally with a graphics card. The pilot fee is open to discussion.
 
 **"Can the whole university use it at once?"**
 Not yet. Today it is one laptop for one help desk. Campus-wide use needs a shared server, and we have not built or tested that.
@@ -66,11 +66,9 @@ Today it is set up for the AICTE curriculum. Loading yours is the first task of 
 **"Who else uses it?"**
 Nobody yet. You would be the first, and the results would be yours to publish.
 
-## Fill in before the meeting
+## Before the meeting
 
-- Your name and the date (slide 1)
-- The pilot fee and the staff hours per week (slide 10)
-- The university's name, and one question its own students ask often
+Find one question the university's own students ask often, and mention it by name.
 
 ## Sources for outside facts
 
