@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Syllabus assistant</title>
+<style>
+  :root { color-scheme: light dark; --ink: light-dark(#1b2430, #e8ebef); --soft: light-dark(#566171, #a5afbc);
+    --page: light-dark(#fff, #14181e); --panel: light-dark(#f3f5f8, #1e242c); --line: light-dark(#c9d0d9, #3a4350);
+    --accent: light-dark(#0b5cad, #7db8f5); --on: light-dark(#fff, #10151b); --bad: light-dark(#a4261d, #ff9d94) }
+  * { box-sizing: border-box }
+  body { margin: 0; background: var(--page); color: var(--ink); font: 17px/1.55 system-ui, sans-serif }
+  main { max-width: 46rem; margin: 0 auto; padding: 3rem 1.25rem 5rem }
+  h1 { font-size: 1.75rem; line-height: 1.2; margin: 0 0 .4rem }
+  h2 { font-size: 1.05rem; margin: 2rem 0 .6rem }
+  p { margin: 0 0 1rem } .soft { color: var(--soft) }
+  form { display: flex; gap: .6rem; margin: 1.5rem 0 1rem }
+  input { flex: 1; min-width: 0; padding: .75rem .9rem; border: 1px solid var(--line); border-radius: 8px; font: inherit;
+    background: var(--page); color: inherit }
+  button { font: inherit; cursor: pointer; border: 0; border-radius: 8px }
+  form button { padding: .75rem 1.3rem; background: var(--accent); color: var(--on); font-weight: 600 }
+  button:disabled { opacity: .6; cursor: wait }
+  :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px }
+  #examples { margin-bottom: 1.8rem }
+  #examples button { display: block; padding: .35rem 0; background: none; color: var(--accent); text-align: left }
+  #answer { font-size: 1.15rem; white-space: pre-wrap } .error { color: var(--bad) }
+  details { background: var(--panel); border-radius: 8px; padding: .8rem 1rem; margin-bottom: .6rem }
+  summary { cursor: pointer; font-weight: 600 }
+  pre { white-space: pre-wrap; overflow-wrap: anywhere; font: .92rem/1.5 system-ui, sans-serif; margin: .8rem 0 }
+  a { color: var(--accent) }
+  @media (max-width: 30rem) { form { flex-direction: column } }
+</style>
+<main>
+  <h1>Ask the AICTE curriculum</h1>
+  <p class="soft">B.Tech in AI and Data Science, 157 pages. Everything runs on this laptop, so your questions never leave it.</p>
+  <form>
+    <input name="question" aria-label="Your question" placeholder="Ask about a course, credits or a semester" maxlength="500" autocomplete="off" required autofocus>
+    <button>Ask</button>
+  </form>
+  <div id="examples">
+    <button type="button">How many credits does the whole degree need?</button>
+    <button type="button">Which textbooks are listed for Data and Internet Security?</button>
+    <button type="button">What is the annual tuition fee?</button>
+  </div>
+  <section aria-live="polite"><p id="answer"></p><p id="time" class="soft"></p></section>
+  <section id="sources"></section>
+</main>
+<script>
+const $ = s => document.querySelector(s), form = $("form"), button = $("form button");
+const add = (parent, tag, text) => { const e = document.createElement(tag); e.textContent = text; parent.append(e); return e };
+function show(title, list, open) {
+  if (!list.length) return;
+  add($("#sources"), "h2", title);
+  for (const s of list) {
+    const d = add($("#sources"), "details", ""); d.open = open;
+    add(d, "summary", `[${s.n}] Page ${s.page}${s.course ? ", " + s.course : ""}`);
+    add(d, "pre", s.text);
+    const a = add(d, "a", "Open this page in the document");
+    a.href = "/document.pdf#page=" + s.pdf_page; a.target = "_blank";
+  }
+}
+form.onsubmit = async e => {
+  e.preventDefault();
+  const answer = $("#answer");
+  button.disabled = true; answer.className = "soft"; answer.textContent = "Searching the document...";
+  $("#time").textContent = ""; $("#sources").replaceChildren();
+  try {
+    const r = await fetch("/ask", { method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ question: form.question.value }) });
+    const d = await r.json();
+    if (!r.ok) throw Error(d.error);
+    answer.className = ""; answer.textContent = d.answer;
+    $("#time").textContent = `Answered in ${d.seconds} seconds`;
+    const used = d.sources.filter(s => s.used);
+    const rest = d.sources.filter(s => !s.used);
+    show("Passages used", used, true);
+    if (!used.length && !d.refused) show("Closest passage (the answer could not be matched to it, so check it yourself)", rest.splice(0, 1), true);
+    show(used.length ? "Also checked" : "Passages checked", rest, false);
+  } catch (err) {
+    answer.className = "error";
+    answer.textContent = err instanceof TypeError ? "The assistant is not running. Start it again, then retry." : err.message;
+  }
+  button.disabled = false;
+};
+$("#examples").onclick = e => { if (e.target.tagName === "BUTTON") { form.question.value = e.target.textContent; form.requestSubmit() } };
+</script>
+</html>

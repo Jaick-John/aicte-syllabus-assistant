@@ -1,0 +1,41 @@
+id,type,question,answer,key_facts,pdf_pages,need
+G01,easy,How many expert lectures does each branch have to organise in a semester?,At least one expert lecture per semester for each branch.,one|1 expert|minimum of 1|at least 1|once,20,any
+G02,easy,Who signed the preface of this curriculum document?,"Col A. Shreenath, Director, Policy and Academic Planning Bureau, AICTE.",Shreenath,7,any
+G03,easy,Which particle physics facility is introduced in the astronomy and astrophysics option?,The Large Hadron Collider.,Large Hadron Collider|LHC,36,any
+G04,easy,What method is taught for measuring power in three-phase circuits?,The two wattmeter method.,two wattmeter|two wattmeters|2 wattmeter|two watt meter|two-wattmeter,41,any
+G05,easy,What tournament formats are covered in Sports and Yoga?,"Knock-out, league/round robin, and combination.",knock-out|knockout;league|round robin;combination,47,any
+G06,easy,Whose theory of learning styles is studied in Design Thinking?,Kolb's learning styles.,Kolb|Kolb’s,49,any
+G07,easy,Who is the instructor of the online course Technical English for Engineers?,Prof. Aysha Iqbal (IIT Madras).,Aysha|Iqbal,62,any
+G08,easy,Which equation is taught along with cell potentials in Chemistry-I?,The Nernst equation.,Nernst,53,any
+G09,easy,What input/output techniques are covered in Computer Organization and Design?,"Interrupts, polling and DMA.",interrupt|interrupts;polling;DMA|direct memory access|direct memory transfer,84,any
+G10,easy,Which game playing technique is included in the introductory AI course?,Mini-max.,mini-max|minimax|min-max,92,any
+G11,easy,Which textbook on NoSQL is recommended for the large datasets courses?,"NoSQL Distilled: A Brief Guide to the Emerging World of Polyglot Persistence, by P. J. Sadalage and M. Fowler.",NoSQL Distilled,97;104,any
+G12,easy,Which ISO standard is discussed in Environmental Science?,ISO 14000.,ISO 14000|ISO14000|14000,90;91,any
+G13,easy,"Who wrote The Innovator's Dilemma, listed for the entrepreneurship course?",Clayton M. Christensen.,Christensen,108,any
+G14,easy,Which named filter is taught for restoring images in the image processing elective?,The Wiener filter.,Wiener,129,any
+G15,easy,Which textbook for the neural network architectures elective is described as an open source book?,"Dive into Deep Learning, by Aston Zhang, Z. Lipton, M. Li and Alex Smola.",Dive into Deep Learning,142,any
+G16,easy,Which IIT's foundation programme inspired the student induction programme?,IIT Gandhinagar (July 2011).,Gandhinagar,147,any
+G17,hard,"In the third year, which semester has the bigger credit load? Give the credits for both.","Semester V, with 22 credits against 17 in Semester VI.",22;17,26;27,all
+G18,hard,Do humanities and social science courses carry more credits than open electives in the whole degree?,"No, they are equal: 15 credits each.",15|fifteen;no|same|equal|equally|both|each|neither|identical,15,any
+G19,hard,"Which engineering science courses carry the most credits, and how many?","Basic Electrical Engineering and Programming for Problem Solving, with 5 credits each.",Basic Electrical;Programming for Problem;5|five,17;25,any
+G20,hard,"If my college picks the quantum mechanics option for physics, what experiments should I expect in the lab?","The Frank-Hertz experiment, the photoelectric effect experiment and recording the hydrogen atom spectrum.",Frank-Hertz|Franck-Hertz;photoelectric|photo electric;hydrogen,35,any
+G21,hard,I have back pain. Which asanas does the yoga syllabus list for it?,"Tadasana, Ardh Matsyendrasana, Vakrasana, Shalabhasana and Bhujangasana.",Tadasana;Matsyendrasana|Ardhmatsyendrasana;Vakrasana;Shalabhasana;Bhujangasana,47,any
+G22,hard,What common writing mistakes does the English course train us to spot?,"Subject-verb and noun-pronoun agreement errors, misplaced modifiers, articles, prepositions, redundancies and clichés.",agreement;modifier|modifiers;article|articles;preposition|prepositions;redundancy|redundancies|redundant;clichés|cliches|cliché|cliche,61,any
+G23,hard,Will I have to program a linked list in the first-year programming course?,"No. Only the notion of a linked list is introduced, with no implementation.",no|not|without,58,any
+G24,hard,Which algorithm design methods should we be able to use after the data structures course?,"The greedy method, divide and conquer, dynamic programming, backtracking, and branch and bound.",greedy;divide and conquer|divide & conquer|divide-and-conquer;dynamic programming;backtracking|back tracking;branch and bound|branch & bound|branch-and-bound,80,any
+G25,hard,"Apart from perfect competition, which kinds of market does the engineering economics course look at?","Monopoly, monopolistic competition, oligopoly and duopoly.",monopoly;monopolistic;oligopoly;duopoly,98,any
+G26,hard,Which techniques for combining several models into one are taught in the Machine Learning course?,"Ensemble methods: boosting, bagging and random forests.",boosting;bagging;random forest|random forests,96,any
+G27,hard,Does the start-up course say anything about a founder leaving or the business going under? Which topics?,"Yes, Module VI covers exit strategies for entrepreneurs, bankruptcy, and succession and harvesting strategy.",exit;bankruptcy,108,any
+G28,hard,"What are the three goals of data security taught in the security course, and which asymmetric ciphers are introduced?","The goals are confidentiality, integrity and availability; the asymmetric ciphers are RSA and ECC.",confidentiality;integrity;availability;RSA;ECC|elliptic curve,113,any
+G29,hard,Which two electives both use the Jurafsky and Martin textbook?,Natural Language Processing and Speech Processing.,Natural Language Processing|NLP;Speech Processing,131;132,all
+G30,hard,What kinds of medical scans do students learn to analyse in the healthcare elective?,"X-ray, CT-scan and ultrasound images.",X-ray|X-rays|Xray;CT|CT-scan|CT-scans;ultrasound|ultrasounds,133,any
+G31,hard,Which books by Edward Tufte are on the reference list for the web data visualization elective?,The Visual Display of Quantitative Information (2001) and Envisioning Information (1990).,Visual Display of Quantitative Information;Envisioning Information,139,any
+G32,hard,"During induction, how does the time for literary activities compare with the time for visiting the local area?","Literary activities get 30 hours and the local area visit gets 10 hours, so three times as much.",30|thirty;10|ten,151,any
+G33,unanswerable,What CGPA do I need to change my branch after the first year?,Not stated in the document.,,,
+G34,unanswerable,How many grace marks can be given if I just miss the pass mark?,Not stated in the document.,,,
+G35,unanswerable,Am I allowed to write the end semester exams in Hindi?,Not stated in the document.,,,
+G36,unanswerable,What laptop configuration should I buy before joining this programme?,Not stated in the document.,,,
+G37,unanswerable,How many computers must a college have in its programming lab?,Not stated in the document.,,,
+G38,unanswerable,On what date does the first semester begin?,Not stated in the document.,,,
+G39,unanswerable,Do I get any credits for joining NCC or NSS?,Not stated in the document.,,,
+G40,unanswerable,Can I take a year off to run my own start-up and rejoin later?,Not stated in the document.,,,

@@ -1,0 +1,6 @@
+.venv/
+.packages/
+__pycache__/
+.claude/
+# AICTE copyright: downloaded on first run, never committed
+data/

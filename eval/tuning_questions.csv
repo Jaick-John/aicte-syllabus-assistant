@@ -1,0 +1,51 @@
+id,type,question,answer,key_facts,pdf_pages,need
+T01,easy,How many credits do I need in total to finish this B.Tech?,163 credits over the four years.,163,5;15,any
+T02,easy,I scored 76 in a subject. What grade is that?,"BB (B+), the grade for the 71-80 range.",BB|B+,21,any
+T03,easy,When did the AICTE council approve the measures that brought in the induction programme and mandatory internships?,"At its 49th council meeting, held on 14 March 2017.","14.03.2017|14th March 2017|14 March 2017|March 14, 2017",7;147,any
+T04,easy,Who is the instructor of the online course Quantum Mechanics I?,Prof. P. Ramadevi (IIT Bombay).,Ramadevi,36,any
+T05,easy,How many experiments are students expected to pick for the Chemistry-I lab?,10 to 12 experiments from the given list.,10-12|10 to 12,54,any
+T06,easy,"Who wrote On Writing Well, one of the suggested readings for English?",William Zinsser.,Zinsser,61,any
+T07,easy,How long is the faculty development programme a teacher must attend before teaching Universal Human Values?,At least one 8-day Faculty Development Program on UHV.,8-day|8 day|eight-day|eight day,72;153,any
+T08,easy,What acoustic features are extracted in the Speech Processing elective?,MFCC.,MFCC|mel-frequency cepstral|mel frequency cepstral,132,any
+T09,easy,Which OS emulator is suggested for building CPU scheduling in the Operating Systems lab?,NachOS.,NachOS,115,any
+T10,easy,Where can I apply online for internships through AICTE?,"On the AICTE Internship Portal, www.internship.aicte-india.org.",internship.aicte-india.org|AICTE Internship Portal,110;122,any
+T11,easy,How many lines of code should the project in the Software Tools and Techniques lab have?,At least 5000 lines.,"5000|5,000",85,any
+T12,easy,How many hours are set aside for physical health activities in the student induction programme?,51 hours.,51,151,any
+T13,easy,How many new students does one senior student buddy look after?,About 5 students.,5|five,152,any
+T14,easy,Which hardware boards are used in the IoT labs?,Raspberry Pi and Arduino.,Raspberry Pi;Arduino,105,any
+T15,easy,Which institute hosts the online alternative for the Indian Constitution course?,National Law School of India University.,National Law School,109,any
+T16,easy,How many credits is Engineering Economics worth?,2 credits.,2|two,16;26;98,any
+T17,easy,Which relaxation technique for better concentration is taught in Sports and Yoga?,Yog-nidra.,Yog-nidra|Yoga Nidra|Yog nidra,47,any
+T18,easy,Who is the author of The Lean Startup?,Eric Ries.,Ries,108,any
+T19,easy,How often does each branch have to arrange an industrial visit?,One industrial visit every semester.,every semester|per semester|each semester,20,any
+T20,easy,What does an FR grade mean?,Fail due to shortage of attendance; the course must be repeated.,attendance;repeat,21,any
+T21,hard,"For a lab subject, how is the final score divided between work during the term and the final exam?",60% internal assessment and 40% end semester exam.,60%|60 percent|60 per cent;40%|40 percent|40 per cent,21,any
+T22,hard,How does the credit load of the third semester compare with that of the last semester?,"Semester III carries 27.5 credits and Semester VIII carries 16, so the third semester is 11.5 credits heavier.",27.5;16,25;27,all
+T23,hard,Compare the two summer internships: when does each happen and how many credits does each give?,Summer Internship I is in the break between Semester IV and V and gives 1.5 credits; Summer Internship II is in the break between Semester VI and VII and gives 3 credits. Each lasts 3 to 4 weeks.,1.5;3;IV and V|4 and 5|fourth and fifth|4th and 5th;VI and VII|6 and 7|sixth and seventh|6th and 7th,110;122,all
+T24,hard,What topics am I allowed to pick from for the fourth professional elective?,"One out of Genetic Algorithms, Hidden Markov Models, Artificial Neural Networks and Support Vector Machines.",Genetic|GA;Hidden Markov|HMM;Neural|ANN;Support Vector|SVM,27;121,any
+T25,hard,What are the different versions of first-year physics a college can choose to teach?,"Any one of: Introduction to Electromagnetic Theory; Introduction to Mechanics; Quantum Mechanics for Engineers; Astronomy and Astrophysics; Oscillation, Waves and Optics.",Electromagnetic;Mechanics;Quantum;Astronomy;Oscillation,31,any
+T26,hard,"Of the core subjects in the fifth semester, which ones carry the most credits, and how many?","Introduction to IoT and Embedded Computing, and Applied AI, with 4.5 credits each.",IoT|Internet of Things;Applied AI|Applied Artificial Intelligence;4.5,18;26,any
+T27,hard,Do basic sciences or engineering sciences get more credits in this degree?,Basic Science Courses get slightly more: 23 credits against 22 for Engineering Science Courses.,23;22,15;17,any
+T28,hard,Which newer big data systems are studied as possible successors to Hadoop?,"Spark, Storm, Giraph and Hive.",Spark;Storm;Giraph;Hive,96;97,any
+T29,hard,"In the lab on programming with large datasets, which tasks have to be done in both MapReduce and Spark?","Computing box-plots and histograms of the numerical variables, and performing classification.",box-plot|box plot|boxplot;histogram;classification,103,any
+T30,hard,Break down how the 100 marks are awarded in the second human values course.,"Faculty mentor assessment 10, self-assessment 10, peer assessment 10, socially relevant project/group activities/assignments 20, and semester end examination 50.",mentor;self;peer;20;50,72,any
+T31,hard,Which families of hashing algorithms does the data security paper cover?,"MD5, SHA1, SHA2 and SHA3.",MD5;SHA1|SHA-1;SHA2|SHA-2;SHA3|SHA-3,113,any
+T32,hard,The unit that runs student clubs is organised along three themes. What are they?,"The Fostering Unit has three axes: the UHV Axis, the Health Axis and the Career Axis.",UHV|Human Values;Health;Career,153,any
+T33,hard,"During induction, do arts and creative work get more time than the human values sessions? Give the hours.",Yes. Creative Practices gets 49 hours and Universal Human Values I gets 22 hours.,49;22,150;151,all
+T34,hard,"Which elective deals with bias in models and attacks on them, and what privacy methods does it teach?",Advanced Machine Learning; it covers differential privacy and federated learning.,Advanced Machine Learning;differential privacy;federated learning,141,any
+T35,hard,How do students have to show their final project in the elective on web-based visualisation?,As both an interactive website and a video presentation.,website;video,138,any
+T36,hard,List in order the steps a student goes through in the design thinking process.,"Empathize, Define, Ideate, Prototype, Test.",Empathi|Empathy;Defin;Ideat;Prototyp;Test,49,any
+T37,hard,"The book by Manning, Raghavan and Schutze is prescribed for more than one elective. Which ones?","Information Retrieval, and Mining of Massive Datasets (or, Techniques of Data Mining).",Information Retrieval;Data Mining|Mining of Massive Datasets,134;136,all
+T38,hard,How much class time does the human values course give to living in harmony with nature and existence?,"Module 4 has 4 lectures and 2 tutorials, each of one hour.",4 lectures|four lectures;2 tutorials|two tutorials|2 practice|two practice,68,any
+T39,hard,"If a subject code ends in 304, what does that number tell me about when it is taught?",It is a third-year course taught in an even semester: the hundreds digit gives the year and an even number means an even semester.,third|3rd;even,16,any
+T40,hard,"Which second-year, fourth-semester subjects have students working in MATLAB?",Introduction to Artificial Intelligence (PC202) and Statistical Analysis and Computing (PC204).,Artificial Intelligence;Statistical Analysis,92;93,all
+T41,unanswerable,What is the minimum attendance percentage I need to sit the end semester exam?,Not stated in the document.,,,
+T42,unanswerable,How much stipend do students get during the summer internship?,Not stated in the document.,,,
+T43,unanswerable,How many credits is the Blockchain Technology elective worth?,Not stated in the document.,,,
+T44,unanswerable,What JEE Main rank is needed for admission to this programme?,Not stated in the document.,,,
+T45,unanswerable,"How is CGPA calculated, and what CGPA is needed for an honours degree?",Not stated in the document.,,,
+T46,unanswerable,Who teaches the NPTEL course recommended as an alternative to the Machine Learning paper?,Not stated in the document.,,,
+T47,unanswerable,Which version of Python must be installed for the large datasets lab?,Not stated in the document.,,,
+T48,unanswerable,What is the maximum number of years a student can take to complete the degree?,Not stated in the document.,,,
+T49,unanswerable,How many marks is the viva worth in Project II?,Not stated in the document.,,,
+T50,unanswerable,How many hours long is the end semester theory paper?,Not stated in the document.,,,

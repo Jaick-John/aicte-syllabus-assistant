@@ -1,0 +1,26 @@
+id,type,question,expected_answer,expected_page
+1,easy,How many credits is the Design Thinking course worth?,1 credit,24
+2,easy,What is the course code for Digital Signal Processing?,PC203,81
+3,easy,In which semester is Applied AI taught?,Semester V (fifth),25
+4,easy,How many credits does Introduction to IoT and Embedded Computing carry?,4.5 credits,25
+5,easy,Who wrote the textbook Discrete-Time Signal Processing?,A. V. Oppenheim and R. W. Shafer (spelled this way in the document),81
+6,easy,Which institute hosts the online course Problem Solving Through Programming in C?,IIT Kharagpur (IIT KGP),58
+7,easy,Which audit course is taught in semester V?,Indian Constitution (AU301),25
+8,easy,Which module of Basic Electrical Engineering covers DC machines?,Module 4,41
+9,easy,Who wrote the 2015 MIT Press book The Internet of Things?,Samuel Greengard,104
+10,easy,What is the total number of credits in semester VI?,17 credits,26
+11,hard,"Which has more credits, semester I or semester II, and by how much?","Semester II, by 5 credits (23.5 against 18.5)",24
+12,hard,Which asanas does the Sports and Yoga course list for hypertension?,"Tadasana, Vajrasana, Pavan Muktasana, Ardha Chakrasana, Bhujangasana and Sharasana",46
+13,hard,Which semester V courses carry 4.5 credits each?,"Introduction to IoT and Embedded Computing, and Applied AI",25
+14,hard,Which IoT protocols are named in the IoT lab practicals?,"HTTP, CoAP, MQTT, AMQP and 6LoWPAN",104
+15,hard,"In the Applied AI practicals, what are the graph dataset and the document dataset each used for?",Graph: identify clusters or communities. Document: sentiment analysis,105
+16,hard,"Which semester VI courses include practical hours, and how many hours a week does each have?","Operating Systems and Computer Networks, 2 practical hours a week each",26
+17,hard,How do the credits for Data and Internet Security compare with those for Computer Networks?,"Data and Internet Security has 3 and Computer Networks has 4, so Computer Networks has 1 more",26
+18,hard,Which modes of encryption are taught in the Data and Internet Security course?,"ECB, CBC and Counter mode",112
+19,hard,"Besides performance, which qualities of a machine learning model does the Advanced Machine Learning elective aim to improve?","Fairness, accountability, transparency and security",140
+20,hard,Which sources of electrical power are covered in Basic Electrical Engineering?,"Wind, solar, fuel cell, tidal, geo-thermal, hydroelectric, thermal-steam, diesel, gas and nuclear",41
+21,unanswerable,How many books can a student borrow from the library?,Not in the document,
+22,unanswerable,Which university offers the best program for data science?,Not in the document,
+23,unanswerable,Can students use a calculator in the end semester exam?,Not in the document,
+24,unanswerable,What percentage of students passed the Machine Learning course last year?,Not in the document,
+25,unanswerable,Which companies recruit students from this programme?,Not in the document,

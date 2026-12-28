@@ -1,0 +1,51 @@
+id,type,question,answer,key_facts,pdf_pages,need
+H01,easy,Who was chairing AICTE when this model curriculum came out?,Prof. Anil D. Sahasrabudhe,Sahasrabudhe,5;7,any
+H02,easy,How many credits do I get for Programming for Problem Solving?,5 credits,5,17;25;57,any
+H03,easy,Who is the author of Theory of Vibrations with Applications?,WT Thomson,Thomson,34,any
+H04,easy,What maths should I have done before taking Quantum Mechanics for Engineers?,A mathematics course on differential equations and linear algebra,differential equations;linear algebra,35,any
+H05,easy,Which professor at IIT Kanpur runs the online Basic Electric Circuits course?,Prof. Ankush Sharma,Ankush,42,any
+H06,easy,Who wrote Light on Yoga?,B.K.S. Iyengar,Iyengar,48,any
+H07,easy,"In chemistry, what kind of diagram is used to apply free energy ideas to metallurgy?",Ellingham diagrams,Ellingham,53,any
+H08,easy,How many lectures and how many tutorials are there in Universal Human Values-II?,28 lectures and 14 tutorials (practice sessions),28;14,65,any
+H09,easy,Which publisher and year is the third edition of Introduction to Algorithms by Cormen and co-authors?,"MIT Press, 2009",MIT;2009,80,any
+H10,easy,Which book by M. Sipser is recommended for Theory of Computation?,"Introduction to the Theory of Computation (Thomson, 2004)",Introduction to the Theory of Computation,83,any
+H11,easy,Roughly how many lines of code should the project in the Software Tools and Techniques lab have?,At least 5000 lines,"5000|5,000",85,any
+H12,easy,What year is the air pollution control act that we study in Environmental Science from?,1981,1981,90,any
+H13,easy,Which software are students supposed to become proficient in for developing AI applications in the introductory AI course?,MATLAB,MATLAB,92,any
+H14,easy,Which module of the entrepreneurship course deals with patents and licences?,Module V (Financing and Protection of Ideas),Module V|Module 5|fifth module|Financing and Protection of Ideas,107,any
+H15,easy,What's the web address of the AICTE internship portal?,www.internship.aicte-india.org,internship.aicte-india.org,110;122,any
+H16,easy,Who are the authors of Natural Language Processing with PyTorch?,Delip Rao and Brian McMahan,Rao;McMahan,131;140,any
+H17,easy,Which elective would teach me about federated learning and differential privacy?,Advanced Machine Learning,Advanced Machine Learning,141,any
+H18,easy,How many hours are set aside for Universal Human Values I in the student induction programme?,22 hours,22,150,any
+H19,easy,What is the weekly lecture-tutorial-practical split for the English course?,"2 lecture hours, 0 tutorial, 2 practical (2-0-2)","2-0-2|2 0 2|L: 2, T: 0, P: 2|2 lecture",16;25;60,any
+H20,easy,What grade is awarded if I fail a course because my attendance was too low?,FR (the course has to be repeated),FR,21,any
+H21,hard,"Besides the electives, what will I be studying in semester six, and how many credits does that whole semester add up to?","Data and Internet Security, Operating Systems and Computer Networks; the semester totals 17 credits",Data and Internet Security;Operating Systems;Computer Networks;17,27,any
+H22,hard,"How many open electives do I get to pick during my third year, and in which semesters do they fall?",Two: Open Elective I in semester V and Open Elective II in semester VI,two|2;V|5|fifth;VI|6|sixth,19,any
+H23,hard,"When we learn CAD drawing, whose standards do we follow for dimensioning by coordinates and for tolerances?",ISO and ANSI standards,ISO;ANSI,44,any
+H24,hard,"Out of all the suggested chemistry lab experiments, how many could we do online through virtual labs instead?",9 of the 17 listed experiments,9|nine;17|seventeen,54;56,all
+H25,hard,What do we cover about strategic decision making between competing players in the second maths course?,"Game theory: introduction, strategic games, Nash equilibrium, mixed strategy and auctions",Nash;mixed strateg;auction,57,any
+H26,hard,I teach the human values foundation course. Am I free to drop some portions or bring in my own extra material?,"No. It should be placed before students as it is, without including anything else or excluding any part; additional content may be offered in separate, higher courses",no|without|as it is;separate|higher course,71,any
+H27,hard,"Across the computer organization, operating systems and networking courses, which books by A. S. Tanenbaum are recommended?","Structured Computer Organization (computer organization), Modern Operating System (operating systems) and Computer Networks (networking)",Structured Computer Organization;Modern Operating System;Computer Networks,84;115;116,all
+H28,hard,"Is first-year physics worth more than first-year chemistry in credits, and what do the two give me altogether?","No, both carry 5.5 credits, so 11 credits together",5.5;11,17;25,any
+H29,hard,"How much of the environmental science syllabus can lecturers leave for students to learn on their own, and how should that learning be checked?","15-20% of the topics (the relatively simple or descriptive ones), assessed through classroom presentations",15-20|15 to 20|15–20;presentation,91,any
+H30,hard,"Is there a textbook that the data analytics and visualisation course, the large datasets architecture course and the large datasets programming lab all have in common?","Yes: Big Data, Big Analytics: Emerging Business Intelligence and Analytic Trends for Today's Businesses by Minelli, Chambers and Dhiraj (Wiley, 2013)","Big Data, Big Analytics|Minelli",95;97;104,all
+H31,hard,Which software tool goes with the language elective and which one goes with the vision elective for hands-on work?,NLTK for Natural Language Processing and OpenCV for Image Processing and Computer Vision,NLTK;OpenCV,130,any
+H32,hard,"Apart from hospital and clinic records, where else does the healthcare AI elective say useful health information can come from?","Data outside the health system: social media, credit card purchases, census records and Internet search activity logs",social media;credit card|purchases;census;search,133,any
+H33,hard,Do the information retrieval elective and the massive data mining elective use different textbooks?,"No, both list the same three: Introduction to Information Retrieval; Search Engines: Information Retrieval in Practice; and Information Retrieval: Implementing and Evaluating Search Engines",no|same|identical;Introduction to Information Retrieval;Information Retrieval in Practice;Implementing and Evaluating Search Engines,134;135;136,all
+H34,hard,"For the web-based visualization elective, in what forms do we have to present what we built at the end?",As both an interactive website and a video presentation,website;video,138,any
+H35,hard,Name the specific convolutional network designs students meet in the elective on neural architectures.,"LeNet-5, AlexNet, Inception and ResNet",LeNet;AlexNet;Inception;ResNet,142,any
+H36,hard,For which probability models do we work out maximum likelihood estimates in the maths elective for machine learning?,"Binomial, multinomial and Gaussian models, i.e. models in the exponential family",binomial;multinomial;Gaussian,137,any
+H37,hard,How do the two summer internships compare in terms of credits and when they happen?,Internship I is worth 1.5 credits and is done in the break between semesters IV and V; Internship II is worth 3 credits and is done between semesters VI and VII,1.5;3;IV|4|fourth;VII|7|seventh,110;122,all
+H38,hard,"Under the general evaluation scheme, does the final exam count for more in a theory paper or in a lab course, and what are the figures?",It counts for more in theory: 60% in theory courses against 40% in practical courses,theory;60;40,21,any
+H39,hard,"Which two parts of the induction programme take up the most time, and how long does each last?",Physical Health and Related Activities (51 hours) and Creative Practices (49 hours),Physical;51;Creative;49,151,any
+H40,hard,How large are the groups of newcomers looked after by a faculty mentor compared with those looked after by a senior student buddy?,About 20 students per faculty mentor and about 5 students per student buddy,20;5,152,any
+H41,unanswerable,What percentage of classes must I attend to be allowed to sit the end semester exam?,Not stated in the document.,,,
+H42,unanswerable,How much stipend will I be paid during the summer internship?,Not stated in the document.,,,
+H43,unanswerable,What punishment does a student get if they are caught ragging a junior?,Not stated in the document.,,,
+H44,unanswerable,"Can diploma holders join directly in the second year through lateral entry, and which courses would they be exempted from?",Not stated in the document.,,,
+H45,unanswerable,What is the maximum batch size allowed for a practical lab session?,Not stated in the document.,,,
+H46,unanswerable,How many extra credits do I need to earn an Honours degree?,Not stated in the document.,,,
+H47,unanswerable,"How long is the end semester theory paper, in hours?",Not stated in the document.,,,
+H48,unanswerable,Which NPTEL course can I take in place of Operating Systems?,Not stated in the document.,,,
+H49,unanswerable,In which semester do we study blockchain?,Not stated in the document.,,,
+H50,unanswerable,What is the maximum number of years allowed to finish the B.Tech?,Not stated in the document.,,,
