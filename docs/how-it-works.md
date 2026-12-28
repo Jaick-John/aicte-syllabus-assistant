@@ -109,7 +109,7 @@ The gap is small and could partly be chance. The safe conclusion is that tuning 
 
 A new reviewer checked the final version from scratch. Verdict: **clean with minor issues**. All earlier fixes held, except that some citations still pointed to the wrong page. It asked 12 new questions: 10 right, 2 wrong, and one of the right answers cited the wrong page.
 
-Fixed since: the citation rule, a crash when `questions.csv` was saved as Excel's plain CSV, stray "passage numbers" text, two bad-input cases, and pitch wording that understated the errors.
+Fixed since: the citation rule, a crash when `questions.csv` was saved as Excel's plain CSV, stray "passage numbers" text, and two bad-input cases.
 
 Not fixed: if the app is force-closed, its private Ollama can stay running until the computer restarts. Marks at the edge of a grade band can be misread.
 

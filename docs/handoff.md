@@ -9,26 +9,27 @@ Last updated: 28 December 2026. Read this first when picking the project up.
 - Public data only. NIRF blocks automated downloads, so a person saves those files.
 - The AICTE PDF is never committed, because AICTE does not allow republishing.
 
-## Status against the brief
+## Status
+
+The project is complete and works as it stands. No work is in progress.
 
 | Part | Status |
 |---|---|
-| A. Local assistant with page and passage shown | Done |
-| B. 25 test questions | Done (`eval/questions.csv`), prepared with AI help. Locked: do not edit them to raise the score |
-| B. Accuracy, time, memory, made-up rate, before and after | Done: 19 of 25 before, 22 of 25 after (`eval/evaluation.xlsx`) |
-| B. Three worst failures and next fixes | Done, in the README |
-| C. 25 universities scored | Done: 22 of 25 have NIRF data. No whole-university file found for Galgotias, Parul and Bennett |
-| README, technical account, one-page note, pitch text | Done; blanks for the owner to fill |
-| Pitch deck | Done, outside this repo, private to the owner |
-| Demo and pitch video | **Not recorded** |
-| Second laptop test | **Not done** |
-| Repo visible to reviewers | Done: public |
+| Local assistant with page and passage shown | Done |
+| 25-question test | Done: 22 of 25 correct, 19 of 25 with keyword search only (`eval/evaluation.xlsx`). Questions and marks were prepared with AI help. Do not edit the questions to raise the score |
+| 100-question test | Done: 74 correct, 14 with something made up (`eval/results/`) |
+| 25 universities scored | Done: 22 of 25 have NIRF data. No whole-university file found for Galgotias, Parul and Bennett |
+| Windows 11, 16 GB RAM | Works from a fresh copy |
+| Second laptop, Mac, Linux, 8 GB RAM | **Not tested** |
 
-## Next steps
+Pitch material was removed from this repo on 28 December 2026.
 
-1. Owner checks the marks in `eval/evaluation.xlsx` against the pages listed.
-2. Test on a second laptop.
-3. Record the video.
+## If you pick it up again
+
+1. Work out credit totals in code. Adding up semesters is the main weakness.
+2. Search a second time before answering "Not in the document" when the match is strong.
+3. Split book lists so each author stays with their own title.
+4. Test on a second laptop.
 
 ## Independent review
 

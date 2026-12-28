@@ -101,10 +101,9 @@ Why the top five lead:
 
 With full data, Galgotias could enter the top five (at most 84.3) and Parul could just edge in (at most 68.2). The same five lead in 7 of 10 weight changes; the "Do weights matter" sheet shows the rest. Evidence for most lower-ranked universities comes from search summaries, as the "How checked" column shows. To rebuild: `python universities/read_nirf.py`, then `python universities/build.py`.
 
-## Pitch and notes
+## More
 
-- [How to pitch this to a Vice Chancellor](docs/pitch.md)
-- [One-page note: tools, time and week one](docs/one-page-note.md)
+- [How it works, what failed and how the model was chosen](docs/how-it-works.md)
 - [Handoff: status and next steps](docs/handoff.md)
 
 ## Limits
