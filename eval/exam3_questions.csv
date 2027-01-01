@@ -1,0 +1,61 @@
+id,type,question,answer,key_facts,pdf_pages,need
+S01,easy,"Out of how many marks is each subject scored, and does a subject with more credits carry more marks?","Every course, theory or practical, is assigned 100 marks irrespective of its credits.",100,21,any
+S02,easy,How many sessions does the first human values module in the student induction programme have?,15 sessions.,15|fifteen,150;151,all
+S03,easy,Which IIT was Prof. Uday B. Desai the director of when he sat on the committee for this curriculum?,IIT Hyderabad.,Hyderabad,7;9,any
+S04,easy,Who was the Vice-Chairman of AICTE when this curriculum was prepared?,Prof. M.P. Poonia.,Poonia,7,any
+S05,easy,Which starter for three phase induction motors is taught in Basic Electrical Engineering?,The star-delta starter.,star-delta,42,any
+S06,easy,"Who teaches the online Engineering Mathematics - I course suggested for first-year maths, and at which IIT?","Prof. Jitendra Kumar, IIT Kharagpur (IIT KGP).",Jitendra Kumar;KGP|Kharagpur,40,any
+S07,easy,"What maths should I have studied before choosing the oscillations, waves and optics option in physics?",A mathematics course on differential equations.,differential equations,37,any
+S08,easy,Which yoga poses are listed for obesity in the sports and yoga course?,"Vajrasana, Hastasana, Trikonasana and Ardh Matsyendrasana.",Vajrasana;Hastasana;Trikonasana;Matsyendrasana,47,any
+S09,easy,Which unit of the Design Thinking course is about putting the customer at the centre?,"Unit 9, Design Thinking and Customer Centricity.",Unit 9|9|nine|ninth,49,any
+S10,easy,"In the chemistry lab, what material is used to adsorb acetic acid?",Charcoal.,charcoal,54,any
+S11,easy,In which semester do we study Theory of Computation?,Semester III.,III|3|third|3rd,17;25,any
+S12,easy,"Who wrote Practical English Usage, suggested for the English course?",Michael Swan.,Swan,61,any
+S13,easy,What is the course code for Computer Networks?,PC306.,PC306|PC 306,18;27;116,any
+S14,easy,The noise pollution rules we learn in Environmental Science are from which year?,"2000: the Noise Pollution (Regulation and Control) Rules, 2000.",2000,89,any
+S15,easy,Who is the professor for the online environmental engineering and science course offered as an alternative to Environmental Science?,"Prof. Brajesh Kumar Dubey, IIT Kharagpur.",Dubey,91,any
+S16,easy,Which famous theorem do students check by sampling in the Statistical Analysis and Computing lab?,The central limit theorem.,central limit,93,any
+S17,easy,Which module of the Indian Constitution course covers the Governor and the State Secretariat?,"Module III, State Government.",III|3|third|State Government,109,any
+S18,easy,Who are the authors of The Startup Owner's Manual?,Steve Blank and Bob Dorf.,Blank;Dorf,108,any
+S19,easy,Whose secret sharing scheme is taught in Data and Internet Security?,Shamir's.,Shamir|Shamirs,113,any
+S20,easy,Am I allowed to do my first summer internship as work from home?,"Yes. Work from Home Internship is one of the accepted options, although an AI or Data Science related industry is preferred.",yes|can be done|accepted option|accepted options|permitted,110,any
+S21,easy,"In the massive datasets mining elective, which hashing technique is used to search high dimensional data?",Locality Sensitive Hashing (LSH).,Locality Sensitive Hashing|LSH,135;136,any
+S22,easy,Which author wrote the text book Interactive Data Visualization for the Web?,Scott Murray.,Murray,139,any
+S23,easy,"In the toolkits elective, which library is used to transfer the style of one image to another?",PyTorch.,PyTorch,139;140,any
+S24,easy,"Who wrote Interpretable Machine Learning, a text book for the Advanced Machine Learning elective?",Christoph Molnar.,Molnar,141,any
+S25,hard,"If I add up the recommended hours of all nine modules of the student induction programme, how many hours is that?",186 hours (22 + 51 + 6 + 10 + 6 + 6 + 30 + 49 + 6).,186,150;151,all
+S26,hard,"Leaving out the audit courses, do I sit more class hours per week in the fourth semester or the fifth? Give both figures.",The fifth: 25 hours a week against 21 in the fourth.,25;21,26,any
+S27,hard,"How many lecture hours a week are there in the sixth semester compared with the eighth, and what is the difference?","15 in semester VI and 9 in semester VIII, so 6 fewer in the eighth.",15;9|nine;6|six,27,any
+S28,hard,"The seventh semester gives more credits than it has weekly class hours. What are the two totals, and which courses explain the gap?",18 credits against 12 weekly hours. Project I and Summer Internship II give 3 credits each with no scheduled class hours.,18;12;Project;Internship,27,any
+S29,hard,"Which gives more credits, Engineering Graphics and Design or Workshop/Manufacturing Practices? Tell me the weekly hours of each too.","Neither: both are worth 3 credits, with 1 lecture hour and 4 practical hours a week each.",3|three;4|four;1|one,17;25;42;62,any
+S30,hard,List every course that counts as humanities and social science in this degree.,English; Design Thinking; Universal Human Values-II; Effective Technical Communication; Engineering Economics; Entrepreneurship and Start-ups.,English;Design Thinking;Human Values;Technical Communication;Engineering Economics;Entrepreneurship,16,any
+S31,hard,Which first semester courses have a tutorial hour every week?,"Physics-I, Mathematics-I and Basic Electrical Engineering, one hour each.",Physics;Mathematics;Basic Electrical,25,any
+S32,hard,Some practicals in Programming for Problem Solving have a virtual lab version. Which ones on the list do not?,Familiarization with the programming environment; problems involving if-then-else structures; pointers and structures; file operations.,familiarization|familiarisation|programming environment;if then else;pointers;file operations|file operation|file handling,58;59,all
+S33,hard,What are all the common postural deformities studied in Sports and Yoga?,"Knock knee, flat foot, round shoulders, lordosis, kyphosis, bow legs and scoliosis.",knock knee|knock knees;flat foot|flat feet;round shoulders|round shoulder|rounded shoulders;lordosis;kyphosis;bow legs|bow leg;scoliosis,47,any
+S34,hard,"Micro ECON and Macro ECON on the economics reading list share one author. Who is that, and who is the co-author of each?","William A McEachern wrote both: Micro ECON with Simrit Kaur, Macro ECON with Indira A.",McEachern;Simrit Kaur|Kaur;Indira,99,any
+S35,hard,Small is Beautiful and Slow is Beautiful are both on the human values reading list. Who wrote which?,Small is Beautiful is by E. F. Schumacher; Slow is Beautiful is by Cecile Andrews.,Schumacher;Andrews,71,any
+S36,hard,"For the software tools lab, who wrote Linux Device Drivers and who wrote the Linux Administration Handbook?","Linux Device Drivers: Rubini and J. Corbet. Linux Administration Handbook: E. Nemeth, G. Snyder and T. R. Hein.",Rubini;Corbet;Nemeth;Snyder;Hein,85,any
+S37,hard,"In the signal processing references, who wrote the book on digital filters, and who wrote the one that uses MATLAB?","Digital Filters: Analysis, Design and Applications is by A. Antoniou. Digital signal processing with MATLAB is by V.K. Ingle and J.G. Proakis.",Antoniou;Ingle;Proakis,82,any
+S38,hard,I got 45 marks in one subject and my friend got 46. Do we get the same grade?,"No. 45 falls in 40-45, grade DD/D. 46 falls in 46-50, grade CD/C.",DD|DD/D;CD|CD/C,21,any
+S39,hard,"I scored 38 percent overall in the second human values course. Have I passed, and if not what happens next?","No. The overall pass percentage is 40%, and a student who fails must repeat the course.",40;repeat|repeated,72,any
+S40,hard,A company has offered me a two week internship for the summer after the sixth semester. Is that long enough for Summer Internship II?,No. The internship should be 3 to 4 weeks.,3 to 4|3 4 weeks|three to four,122,any
+S41,hard,"Can I take Information Retrieval as my third professional elective in the seventh semester? If not, what are the choices?","No. Professional Elective III should be one of Computer Vision and Image Processing, Natural Language Processing or Speech Processing.",vision;Natural Language Processing|NLP;speech,27;121,any
+S42,hard,"What methods for treating waste water are taught at the primary, secondary and tertiary stages?","Primary: sedimentation and froth flotation. Secondary: activated sludge treatment, trickling filter and bioreactor. Tertiary: membrane separation technology and reverse osmosis (RO).",sedimentation;froth;activated sludge;trickling filter;bioreactor;membrane;RO|reverse osmosis,89,any
+S43,hard,"Which two different online courses by Prof. Manoj Harbola are suggested for the physics options, and where is the professor based?","Introduction to Electromagnetic Theory and Engineering Mechanics, both from IIT Kanpur.",Electromagnetic Theory;Engineering Mechanics;Kanpur,33;34,all
+S44,hard,"In the digital logic lab, what should we do about the seconds on our digital clock if the FPGA board does not have enough displays?",Show the seconds on a blinking LED and output the time in hh.mm format.,blinking;LED|LEDs,78,any
+S45,hard,"Who runs the Fostering Unit in a college day to day, and which other unit does it turn to for support?","It is largely managed by students, with the help of one fostering unit faculty mentor, and it takes support from the induction unit (SIP Cell) when required.",students;mentor;induction unit|SIP Cell,154,any
+S46,hard,"Where and when did the foundation course in human values begin, and in what year did AKTU take it up?",It started at IIIT Hyderabad in 2005; AKTU (then UP Technical University) introduced it in 2009.,Hyderabad;2005;2009,147,any
+S47,hard,How does the introductory AI course teach machines to deal with uncertainty? Name the approaches.,"Bayesian Networks, Dempster-Shafer theory, certainty factors and fuzzy logic.",Bayesian;Dempster;certainty factors|certainty factor;fuzzy,92,any
+S48,hard,"Which statistics practical uses government data, and what sort of relationship might we look for in it?","The practical using census data from the Government of India, for example a multivariate analysis to find correlation between various attributes of the data.",census;correlation|correlations,93,any
+S49,unanswerable,What is the average salary package that graduates of this programme get?,Not in the document.,,,any
+S50,unanswerable,How many of the internal assessment marks are given just for attendance?,Not in the document.,,,any
+S51,unanswerable,Which certificate must the company give me so that my summer internship is counted?,Not in the document.,,,any
+S52,unanswerable,How many students must sign up before a college will run a professional elective?,Not in the document.,,,any
+S53,unanswerable,Do I have to publish a research paper to pass Project II?,Not in the document.,,,any
+S54,unanswerable,What teacher to student ratio must the department keep for its regular theory classes?,Not in the document.,,,any
+S55,unanswerable,How much is the exam fee for a SWAYAM or NPTEL course taken in place of a subject?,Not in the document.,,,any
+S56,unanswerable,Which NPTEL course can I take instead of Theory of Computation?,Not in the document.,,,any
+S57,unanswerable,Can I earn a minor degree in another branch along with this B.Tech?,Not in the document.,,,any
+S58,unanswerable,How many marks are cut if I submit my lab record late?,Not in the document.,,,any
+S59,unanswerable,What safety gear do I have to wear in the workshop?,Not in the document.,,,any
+S60,unanswerable,How many pages long should the Independent Project report be?,Not in the document.,,,any

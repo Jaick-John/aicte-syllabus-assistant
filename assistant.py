@@ -29,6 +29,7 @@ Use only the numbered passages. They are the only thing you know.
 - Check that the passage is about the exact course, semester or item asked for. A similar one is not good enough.
 - If the passages do not state the answer, reply with exactly: {REFUSAL}
 - Never use outside knowledge and never guess."""
+CUT_SHORT = "This answer was cut short because it was too long. Check the page for the rest, or ask for a smaller part."
 REMINDER = f"Answer in full sentences with passage numbers. If the passages do not state it, reply exactly: {REFUSAL}"
 NO_ANSWER = re.compile(r"\b(not|n't|no|none|cannot)\b", re.I)
 ABOUT_SOURCE = re.compile(r"\b(documents?|passages?|texts?|information|details?)\b", re.I)
@@ -138,15 +139,18 @@ class Assistant:
         found = self.search(question, mode)
         passages = "\n\n".join(f"[{n}] (page {c['page']}{'; course ' + c['course'] if c['course'] else ''})\n{c['text']}"
                                for n, c in enumerate(found, 1))
-        answer = REFUSAL
+        answer, cut = REFUSAL, False
         if found:
-            answer = ollama("chat", model=CHAT_MODEL, stream=False, keep_alive="30m", options=OPTIONS,
+            reply = ollama("chat", model=CHAT_MODEL, stream=False, keep_alive="30m", options=OPTIONS,
                             messages=[{"role": "system", "content": PROMPT},
                                       {"role": "user", "content": f"Passages:\n{passages}\n\nQuestion: {question}\n{REMINDER}"}],
-                            )["message"]["content"].strip()
+                            )
+            answer, cut = reply["message"]["content"].strip(), reply.get("done_reason") == "length"
         if is_refusal(answer):
             return {"answer": REFUSAL, "refused": True, "sources": self.sources(found, set())}
         answer, used = check_citations(answer, found)
+        if cut:
+            answer += "\n\n" + CUT_SHORT
         return {"answer": answer, "refused": False, "sources": self.sources(found, used)}
 
     @staticmethod

@@ -1,6 +1,6 @@
 # Handoff
 
-Last updated: 28 December 2026. Read this first when picking the project up.
+Last updated: 2 January 2027. Read this first when picking the project up.
 
 ## Decisions that are settled
 
@@ -16,13 +16,14 @@ The project is complete and works as it stands. No work is in progress.
 | Part | Status |
 |---|---|
 | Local assistant with page and passage shown | Done |
-| 25-question test | Done: 22 of 25 correct, 19 of 25 with keyword search only (`eval/evaluation.xlsx`). Questions and marks were prepared with AI help. Do not edit the questions to raise the score |
+| 25-question test | Done: 12 of 25 correct, 14 of 25 with keyword search only (`eval/evaluation.xlsx`). The owner supplied the topics and five questions. AI reworded the rest and drafted answers and marks |
+| 60-question blind test | Done: 42 correct, 10 with something made up (`eval/results/exam3_blind_grades.csv`) |
 | 100-question test | Done: 74 correct, 14 with something made up (`eval/results/`) |
-| 25 universities scored | Done: 22 of 25 have NIRF data. No whole-university file found for Galgotias, Parul and Bennett |
+| 25 universities scored | Done: 22 of 25 have NIRF data. No whole-university file found for Galgotias, Dayananda Sagar and Parul. Criteria were rewritten on 2 January 2027: see the Method sheet |
 | Windows 11, 16 GB RAM | Works from a fresh copy |
 | Second laptop, Mac, Linux, 8 GB RAM | **Not tested** |
 
-Pitch material was removed from this repo on 28 December 2026.
+The pitch deck, script, one-page note and videos are kept outside this repo.
 
 ## Where things are
 
@@ -34,20 +35,23 @@ Pitch material was removed from this repo on 28 December 2026.
 | Change the page people see | `index.html` |
 | Run the quick checks (no model needed) | `python test_assistant.py` |
 | Run the 25-question test | Move `eval/evaluation.xlsx` first, then `python eval/evaluate.py` |
-| Rebuild the university ranking | Needs the NIRF PDFs in `data/`. `python universities/read_nirf.py`, then `python universities/build.py` |
+| Rebuild the university ranking | `python universities/build.py`. Run `python universities/read_nirf.py` first only if you add NIRF PDFs to `data/`. Open the sheet in Excel and save it, or previews show no totals |
 
 After any change to search, the prompt or the model, write new questions to test it. All the existing question files have been seen, so a better score on them proves little.
 
 ## If you pick it up again
 
-1. Work out credit totals in code. Adding up semesters is the main weakness.
-2. Search a second time before answering "Not in the document" when the match is strong.
-3. Split book lists so each author stays with their own title.
-4. Test on a second laptop.
+A rebuilt version already tried credit totals in code, whole book-list entries and a second look before refusing. It tied on new questions (42 of 60 each), so it was not used. Do not rebuild the same thing and expect a gain. Details: [how it works](how-it-works.md#january-2027-a-rebuilt-version-that-only-tied).
+
+1. Wrong refusals with the right page in hand are the most common failure (four of five on the 25 questions). A second try was tested and did not help overall.
+2. Check that the cited passage supports a yes or no before giving one.
+3. Send "most" and "fewest" questions to code that reads all the tables.
+4. Improve search for everyday wording. "Miss too many classes" does not find "shortage of attendance".
+5. Test on a second laptop.
 
 ## Independent review
 
-Two reviews, both by AI agents. The second, on the final version, says "clean with minor issues". The medium faults it found are fixed, except grade-band edges. Details: [how it works](how-it-works.md#second-independent-review).
+Three reviews, all by AI agents. The latest, on 2 January 2027, used three separate reviewers and said "ready with fixes". The important faults are fixed. Details: [how it works](how-it-works.md#third-independent-review-january-2027).
 
 ## Things that are easy to get wrong
 
@@ -55,4 +59,4 @@ Two reviews, both by AI agents. The second, on the final version, says "clean wi
 - Do not ask about Project II credits or total core credits. The document contradicts itself.
 - Page numbers are the ones printed on the page. The PDF viewer shows one more.
 - "VIT" news is sometimes about VIT Pune, a different institution. One source had this mistake and was replaced.
-- Most lower-ranked universities' AI evidence comes from search summaries. The "How checked" column says which.
+- University ranks 4 to 9 are within 2 points, so do not present that order as firm. Levels follow the written rules on the Method sheet: if a source gives a number of people, the number decides. SRM's computing page would not load, so that claim is unconfirmed. The "How checked" column says how each row was checked.

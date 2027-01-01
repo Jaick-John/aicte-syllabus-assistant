@@ -4,7 +4,8 @@
 
 - The assistant answers questions about a 157-page AICTE curriculum on a laptop, and shows the page it used.
 - On 100 unseen questions, graded blind, the chosen version got **74 right**. **14 answers contained something wrong or unsupported.** It correctly said "Not in the document" **20 times out of 20**.
-- We tried more than 20 other setups. Some scored better on questions we had tuned on. None of the finalists beat the first version on new questions, so we went back to it and kept the bug fixes.
+- We tried more than 20 other setups. Some scored better on questions we had tuned on. None of the finalists beat the first version in the blind exams, so we went back to it and kept the bug fixes.
+- A third blind test in January 2027 (60 questions) gave **42 right**, with something made up in 10 answers.
 - These grades come from a separate AI examiner, not a person. The separate 25-question test is in the [README](../README.md#test-results).
 
 ## How it works
@@ -89,6 +90,20 @@ Before opening exam 2 we fixed a rule: the fewest made-up answers wins, among ve
 
 The gap is small and could partly be chance. The safe conclusion is that tuning gave no proven gain, and the simpler version made fewer things up.
 
+### January 2027: a rebuilt version that only tied
+
+We tried again to fix the known faults: credit totals, course counts, grades and book lists worked out in code, and a second look before refusing. Each change was kept only if it helped, or did no harm, on 200 questions already seen.
+
+| | This version | Rebuilt version |
+|---|---|---|
+| 200 practice questions, automatic scoring | 141 | 162 |
+| **60 new questions, blind graded** | **42** | **42** |
+| Of those 60, something made up | 10 | 9 |
+| The 25 README questions, draft marks | 12 | 13 |
+| Of those 25, something made up | 6 | 5 |
+
+The rule, fixed before the blind test, was that the rebuilt version goes in only if it wins. It fixed some answers and broke others, and added about 360 lines of code. So the simpler version stayed. This is the second time that gains on practice questions did not carry over to new ones. The rebuilt version's answers to the 25 questions are in `eval/results/rebuilt_version_25.csv`. Its practice runs and code are not in this repository.
+
 ## What failed, and what we did
 
 | Problem | Fix |
@@ -113,10 +128,19 @@ Fixed since: the citation rule, a crash when `questions.csv` was saved as Excel'
 
 Not fixed: if the app is force-closed, its private Ollama can stay running until the computer restarts. Marks at the edge of a grade band can be misread.
 
+## Third independent review, January 2027
+
+Three new AI reviewers checked the test results, the university scores, and the code and setup. Nothing critical was found, and no test mark was changed. Fixed since:
+
+- The app's private Ollama contacted ollama.com at every start. That feature is now switched off.
+- Long answers stopped mid-list without saying so. They now say they were cut short.
+- Rebuilding the university sheet without the NIRF files erased the data. It now stops instead.
+- Four university levels broke the written scoring rules. Correcting them moved Amity from 4th to 10th.
+
 ## Remaining weaknesses
 
-1. **Adding up credits across semesters.** Every version tested gave invented totals on both exam questions of this kind. Next fix: calculate totals from the tables in code, not with the model.
-2. **Wrong refusals.** It sometimes says "Not in the document" when the right page was found. The 40% minimum internal mark on page 20 is one example. Next fix: a second try with a simpler prompt before refusing.
+1. **Totals and comparisons across tables.** It sees six passages, not every table, so it gets "most" and "fewest" questions wrong. Code that worked out credit totals and course counts was tried in January and did not raise the blind score. It did not cover "most" and "fewest".
+2. **Wrong refusals.** It sometimes says "Not in the document" when the right page was found: four of its five wrong refusals on the 25 questions. A second try before refusing was tested in January. It fixed some and caused others. A larger model may be the real answer.
 3. **Incomplete or mixed-up lists.** It can miss an item, or take one from a similar course. Next fix: show the full table beside the answer.
 
 ## Speed and memory
@@ -131,6 +155,7 @@ Measured on one laptop: Intel i5-11260H, 16 GB of memory, RTX 3050 graphics card
 ## How far to trust these numbers
 
 - By difficulty, the first version got 36 of 40 easy, 18 of 40 hard and 20 of 20 unanswerable questions right.
+- The December exams counted a right answer with a false claim added as correct, and also as made up. By the stricter January rule, the first version has 70 of 100 and the Qwen version 64.
 - The questions and grades come from an AI examiner. A person has not checked them.
 - The two exams tested the first version before the bug fixes were added. With the fixes, the same version scored 141 of 200 on all the questions seen so far, against 138 without them (automatic scoring), and gave 33 confident wrong answers instead of 39. That shows the fixes did no harm. It is not a score on new questions.
 - Not tested: a second physical laptop, a Mac, Linux, or a laptop with 8 GB of memory.

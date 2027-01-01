@@ -53,7 +53,7 @@ function show(title, list, open) {
   add($("#sources"), "h2", title);
   for (const s of list) {
     const d = add($("#sources"), "details", ""); d.open = open;
-    add(d, "summary", `[${s.n}] Page ${s.page}${s.course ? ", " + s.course : ""}`);
+    add(d, "summary", `[${s.n}] Page ${s.page} (PDF page ${s.pdf_page})${s.course ? ", " + s.course : ""}`);
     add(d, "pre", s.text);
     const a = add(d, "a", "Open this page in the document");
     a.href = "/document.pdf#page=" + s.pdf_page; a.target = "_blank";

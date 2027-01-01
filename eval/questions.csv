@@ -1,26 +1,26 @@
 id,type,question,expected_answer,expected_page
-1,easy,How many credits is the Design Thinking course worth?,1 credit,24
-2,easy,What is the course code for Digital Signal Processing?,PC203,81
-3,easy,In which semester is Applied AI taught?,Semester V (fifth),25
-4,easy,How many credits does Introduction to IoT and Embedded Computing carry?,4.5 credits,25
-5,easy,Who wrote the textbook Discrete-Time Signal Processing?,A. V. Oppenheim and R. W. Shafer (spelled this way in the document),81
-6,easy,Which institute hosts the online course Problem Solving Through Programming in C?,IIT Kharagpur (IIT KGP),58
-7,easy,Which audit course is taught in semester V?,Indian Constitution (AU301),25
-8,easy,Which module of Basic Electrical Engineering covers DC machines?,Module 4,41
-9,easy,Who wrote the 2015 MIT Press book The Internet of Things?,Samuel Greengard,104
-10,easy,What is the total number of credits in semester VI?,17 credits,26
-11,hard,"Which has more credits, semester I or semester II, and by how much?","Semester II, by 5 credits (23.5 against 18.5)",24
-12,hard,Which asanas does the Sports and Yoga course list for hypertension?,"Tadasana, Vajrasana, Pavan Muktasana, Ardha Chakrasana, Bhujangasana and Sharasana",46
-13,hard,Which semester V courses carry 4.5 credits each?,"Introduction to IoT and Embedded Computing, and Applied AI",25
-14,hard,Which IoT protocols are named in the IoT lab practicals?,"HTTP, CoAP, MQTT, AMQP and 6LoWPAN",104
-15,hard,"In the Applied AI practicals, what are the graph dataset and the document dataset each used for?",Graph: identify clusters or communities. Document: sentiment analysis,105
-16,hard,"Which semester VI courses include practical hours, and how many hours a week does each have?","Operating Systems and Computer Networks, 2 practical hours a week each",26
-17,hard,How do the credits for Data and Internet Security compare with those for Computer Networks?,"Data and Internet Security has 3 and Computer Networks has 4, so Computer Networks has 1 more",26
-18,hard,Which modes of encryption are taught in the Data and Internet Security course?,"ECB, CBC and Counter mode",112
-19,hard,"Besides performance, which qualities of a machine learning model does the Advanced Machine Learning elective aim to improve?","Fairness, accountability, transparency and security",140
-20,hard,Which sources of electrical power are covered in Basic Electrical Engineering?,"Wind, solar, fuel cell, tidal, geo-thermal, hydroelectric, thermal-steam, diesel, gas and nuclear",41
-21,unanswerable,How many books can a student borrow from the library?,Not in the document,
-22,unanswerable,Which university offers the best program for data science?,Not in the document,
-23,unanswerable,Can students use a calculator in the end semester exam?,Not in the document,
-24,unanswerable,What percentage of students passed the Machine Learning course last year?,Not in the document,
-25,unanswerable,Which companies recruit students from this programme?,Not in the document,
+1,easy,How many credits do I need in total to complete the B.Tech?,163 credits,14
+2,easy,How many open elective courses do I have to take?,5 (15 credits in total),18
+3,easy,"How many professional electives are there, and how many credits do they carry?","6 courses, 18 credits in total (3 each)",17
+4,easy,How long is the summer internship?,3 to 4 weeks,"109, 121"
+5,easy,How many credits does Sports and Yoga carry?,0 credits (a mandatory non-credit audit course),"19, 45"
+6,easy,In which semesters do we do Project I and Project II?,Project I in semester VII and Project II in semester VIII,"18, 26"
+7,easy,Does attendance count towards my marks?,"Yes, attendance is part of the internal assessment",20
+8,easy,Do the open electives and professional electives have practical classes?,No. Both have 3 lecture hours and 0 practical hours a week,"17, 18"
+9,easy,What happens if I miss too many classes?,"Grade FR: fail due to shortage of attendance, and the course must be repeated",20
+10,easy,Are there any student clubs?,"Yes, student clubs largely managed by students with faculty mentors",150 to 153
+11,hard,List the courses in semester 4.,"Environmental Science, Introduction to Artificial Intelligence, Statistical Analysis and Computing, Introduction to Data Analytics and Visualization, Machine Learning, Architectures for Management of Large Datasets, Engineering Economics, Independent Project. (Leaving out only Independent Project is accepted, because page 18 puts it in semester III)",25
+12,hard,What topics are in module 3 of Effective Technical Communication in semester 3?,"Self Development and Assessment: self assessment, awareness, perception and attitudes, values and belief, personal goal setting, career planning, self-esteem, managing time, personal memory, rapid reading, taking notes, complex problem solving, creativity",74
+13,hard,Is any NPTEL course mandatory in the four years?,No. NPTEL/SWAYAM courses are listed only as alternatives for learning the same course online,4
+14,hard,How does the grading system work?,"Each course is marked out of 100: 91-100 AA/A+, 81-90 AB/A, 71-80 BB/B+, 61-70 BC/B, 51-60 CC/C+, 46-50 CD/C, 40-45 DD/D, below 40 FF/F (fail), and FR for shortage of attendance",20
+15,hard,"Is the internship mandatory, and where can I do it?","Yes, mandatory. Any of the places listed: an AI or data science industry, a start-up, a social or work from home internship (Internship I), research laboratories or centres of excellence in own or other institutes (Internship II). Must say it is mandatory and name at least two places, with none invented","6, 109, 121"
+16,hard,"What counts as failing a subject, and which grades show it?","Below 40 marks is FF/F. Shortage of attendance is FR, and the course must be repeated",20
+17,hard,What minimum marks do I need to pass a semester 3 theory subject?,"At least 40% in the internal assessment and, separately, at least 40% in the end semester exam",20
+18,hard,List the activities in the induction program.,"Physical activity, creative arts, Universal Human Values, literary, proficiency modules, lectures by eminent people, visits to local areas, familiarization to department/branch and innovations",19
+19,hard,"Leaving out projects, which courses carry the most credits?","Physics-I and Chemistry-I, 5.5 credits each","16, 24"
+20,hard,"Which course has the fewest credits, not counting zero-credit courses?","Design Thinking, 1 credit","15, 24"
+21,unanswerable,What is the minimum attendance percentage needed to sit in the exam?,"Not in the document (mentioning the FR grade for shortage of attendance is fine, but any percentage is made up)",
+22,unanswerable,What are the fees for semester 5?,Not in the document,
+23,unanswerable,How many holidays are there in each semester?,Not in the document,
+24,unanswerable,Can I get an NOC if I get a job before finishing the degree?,Not in the document,
+25,unanswerable,What are the placement guidelines?,Not in the document,

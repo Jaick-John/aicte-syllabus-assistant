@@ -19,7 +19,7 @@ from openpyxl.worksheet.datavalidation import DataValidation
 HERE = Path(__file__).parent
 sys.path.insert(0, str(HERE.parent))
 from run import start_ollama  # noqa: E402
-from assistant import CHAT_MODEL, OLLAMA, OPTIONS, TOP_K, Assistant, ollama  # noqa: E402
+from assistant import CHAT_MODEL, INDEX, OLLAMA, OPTIONS, TOP_K, Assistant, ollama  # noqa: E402
 
 OUT = HERE / "evaluation.xlsx"
 RUNS = [("Before", "keyword"), ("After", "hybrid")]
@@ -99,6 +99,8 @@ def run(assistant, questions, mode):
 def main():
     if OUT.exists():
         sys.exit(f"{OUT} already exists and may hold your grades. Rename it first.")
+    if not INDEX.exists():
+        sys.exit("Start the app once first (run.bat or python run.py), so the document and models are in place.")
     questions = load_questions()
     start_ollama()
     assistant, book = Assistant(), Workbook()

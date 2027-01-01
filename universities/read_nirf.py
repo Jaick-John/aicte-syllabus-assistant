@@ -28,18 +28,25 @@ def read(path):
     capital = text[start:text.index("Operational expenditure", start)]
     # The first figure after each label is the latest year, 2023-24.
     spend = [int(re.search(label + r"[^\d]*?\n\s*(\d+)\s*\(", capital)[1]) for label in ("Library", "New Equipment")]
-    return code[1], sum(t for _, _, t in rows), round(sum(spend) / 1e7, 2)
+    # Graduates of 2023-24 from four-year undergraduate degrees: graduated, placed, median salary in figures and words, higher studies.
+    placement = re.split(r"\n(?:UG|PG)[^\n]*\[|Ph\.D Student", text[text.index("UG [4 Years Program(s)]: Placement") + 5:])[0]
+    grads = re.findall(r"2023-24\s+(\d+)\s+(\d+)\s+\d+\s*\([^)]*\)\s+(\d+)", placement)
+    if len(grads) != 1:
+        sys.exit(f"{path.name}: the placement table could not be read safely.")
+    return code[1], sum(t for _, _, t in rows), round(sum(spend) / 1e7, 2), *grads[0]
 
 
 def main():
     out = {}
     for path in sorted((HERE.parent / "data").rglob("IR-O-*.pdf")):
-        code, students, crore = read(path)
+        code, *figures = read(path)
         folder = "University" if code in RANKED_AS_UNIVERSITY_ONLY else "Overall"
-        out[code] = [code, students, crore,
+        out[code] = [code, *figures,
                      f"https://www.nirfindia.org/nirfpdfcdn/2025/pdf/{folder}/IR-O-{code}.pdf"]
+    if not out:
+        sys.exit("No NIRF PDFs found in data/. nirf.csv was left unchanged.")
     with open(HERE / "nirf.csv", "w", encoding="utf-8", newline="") as f:
-        csv.writer(f, lineterminator="\n").writerows([["code", "students", "spending_crore", "source"], *out.values()])
+        csv.writer(f, lineterminator="\n").writerows([["code", "students", "spending_crore", "graduates", "placed", "higher_studies", "source"], *out.values()])
     print(len(out), "universities read")
 
 

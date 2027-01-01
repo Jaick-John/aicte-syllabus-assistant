@@ -18,4 +18,10 @@ for text in ("Not in the document.", "The document does not mention tuition fees
 for text in ("Audit courses carry no credits [1].", "Yes, 163 credits [2].",
              "Lab hours are not specified in the document, but lecture hours are 3 [1]."):
     assert not A.is_refusal(text), text
+# A reply stopped by the length limit must say so.
+bot = A.Assistant.__new__(A.Assistant)
+bot.search = lambda question, mode: [{"page": 1, "pdf_page": 2, "course": "", "text": "Physics-I carries 5.5 credits"}]
+for reason, expected in (("length", True), ("stop", False)):
+    A.ollama = lambda *a, **k: {"message": {"content": "Physics-I carries 5.5 credits [1]."}, "done_reason": reason}
+    assert bot.ask("Physics credits?")["answer"].endswith(A.CUT_SHORT) == expected, reason
 print("All checks passed")

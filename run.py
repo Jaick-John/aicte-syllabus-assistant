@@ -5,6 +5,7 @@ import http.client
 import importlib.util
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -49,7 +50,8 @@ def start_ollama():
     print("Starting Ollama...")
     address = OLLAMA.split("/")[2]
     server = subprocess.Popen([exe, "serve"], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
-                              env={**os.environ, "OLLAMA_HOST": address, "LLAMA_ARG_CACHE_RAM": "0"})
+                              env={**os.environ, "OLLAMA_HOST": address, "LLAMA_ARG_CACHE_RAM": "0",
+                                   "OLLAMA_NO_CLOUD": "1"})
     atexit.register(stop_ollama, server)
     for _ in range(60):
         if ollama_up():
@@ -168,7 +170,8 @@ class Handler(BaseHTTPRequestHandler):
             return self.reply(404, {"error": "Not found"})
         try:
             size = max(0, int(self.headers.get("Content-Length", 0)))
-            question = str(json.loads(self.rfile.read(min(size, 10_000)))["question"]).strip()[:500]
+            question = json.loads(self.rfile.read(min(size, 10_000)))["question"]
+            question = question.strip()[:500] if isinstance(question, str) and re.search(r"\w", question) else ""
         except (ValueError, KeyError, TypeError, RecursionError):
             question = ""
         if not question:
